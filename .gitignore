@@ -1,0 +1,34 @@
+# 环境变量（含密钥）
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# 虚拟环境
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# 临时文件
+*.tmp
+*.swp
+.DS_Store
+
+# 向量数据库
+.docqa_chromadb/
+
+# 模型文件（太大）
+.models/
+
+# 数据文件
+data/books/
+data/parsed/

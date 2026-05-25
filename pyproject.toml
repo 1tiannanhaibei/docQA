@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "docqa"
+version = "0.1.0"
+description = "基于 DeepSeek-V4 API 的长文档问答工具"
+requires-python = ">=3.10"
+dependencies = [
+    "openai>=1.0.0",
+    "pymupdf>=1.23.0",
+    "chromadb>=0.4.0",
+    "rich>=13.0.0",
+    "python-dotenv>=1.0.0",
+    "sentence-transformers>=3.0.0",
+    "pdfplumber>=0.10.0",
+]
+
+[project.scripts]
+docqa = "docqa.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["docqa*"]

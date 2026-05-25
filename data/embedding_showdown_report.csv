@@ -1,0 +1,21 @@
+﻿id,difficulty,question,./.models/iic/nlp_gte_sentence-embedding_chinese-base_top1_hit,./.models/iic/nlp_gte_sentence-embedding_chinese-base_top3_hit,./.models/iic/nlp_gte_sentence-embedding_chinese-base_time_ms,./.models/iic/nlp_gte_sentence-embedding_chinese-base_+_term_bridge_top1_hit,./.models/iic/nlp_gte_sentence-embedding_chinese-base_+_term_bridge_top3_hit,./.models/iic/nlp_gte_sentence-embedding_chinese-base_+_term_bridge_time_ms,bge-large-zh-v1.5_top1_hit,bge-large-zh-v1.5_top3_hit,bge-large-zh-v1.5_time_ms
+1,1,什么是人工智能在医疗领域的主要应用？在第几章有定义？,False,True,93.0,False,True,234.8,False,True,81.6
+2,1,请解释什么是深度学习模型？文档中哪一章首次提到它？,True,True,89.6,True,True,261.7,False,True,85.3
+3,1,文档中如何定义个性化医疗？请指出所在章节。,True,True,82.1,True,True,289.7,True,True,78.9
+4,1,什么是分子模拟？它在第几章有说明？,True,True,63.5,True,True,184.4,True,True,77.6
+5,1,文档中提到的多模态 AI 模型是什么意思？在哪一章出现？,True,True,86.5,True,True,261.5,False,True,103.1
+6,2,请总结第二章医疗影像诊断的核心内容，包括主要技术和成果数据。,True,True,109.4,True,True,506.0,True,True,87.3
+7,2,第三章药物研发的主要论点是什么？请概括该章的逻辑结构。,True,True,94.1,True,True,421.8,True,True,89.7
+8,2,第四章个性化医疗的核心论述是什么？请列出该章的关键论据。,True,True,103.6,True,True,308.6,True,True,88.6
+9,2,第一章引言提出了哪些问题？作者是如何引出全文主题的？,False,True,95.8,True,True,433.3,False,True,99.2
+10,2,请用 3-5 句话总结第五章关于 AI 医疗未来发展的核心观点。,True,True,95.2,False,True,407.3,True,True,101.6
+11,3,第二章的 AI 影像诊断技术和第四章的个性化医疗有什么联系？影像数据如何服务于个性化治疗？,True,True,143.4,True,True,615.2,True,True,113.2
+12,3,第三章的 AI 制药和第四章的个性化医疗之间存在什么关系？靶向药物的研发如何受益于 AI 药物发现？,True,True,150.3,True,True,593.3,True,True,96.0
+13,3,第一章概述的 AI 医疗三大应用方向中，哪个已经有了具体的临床成果？请结合第二章和第三章的内容分析。,False,True,157.4,True,True,409.8,False,True,109.9
+14,3,第五章讨论的数据隐私和算法透明性问题，在第二章和第四章的具体应用中会如何体现？请结合各章内容分析。,True,True,165.4,True,True,531.0,True,True,119.5
+15,3,从全书的论述来看，AI 技术在诊断（第二章）、研发（第三章）和治疗（第四章）三个环节中，哪个环节的 AI 应用最为成熟？请引用各章论据进行比较。,False,True,222.8,False,True,457.0,False,True,137.6
+16,4,假设你是一家医院的 CTO，请依据文档中第二章和第四章的原理，设计一个从影像诊断到个性化治疗的 AI 辅助工作流程。,True,True,172.4,True,True,526.4,True,True,125.6
+17,4,某药企想将药物研发周期从 10 年缩短到 5 年，请依据第三章的内容，提出一个结合 AI 技术的具体实施方案。,True,True,156.7,True,True,360.9,True,True,111.6
+18,4,一个发展中国家想引入 AI 医疗系统，但面临数据和资金限制。请依据第五章讨论的挑战，给出优先级排序和建议。,True,True,162.0,True,True,1132.5,True,True,119.9
+19,4,某肿瘤科室收到一份基因检测报告，请依据第四章的原理，说明如何利用 AI 系统为该患者推荐靶向药物，列出完整决策流程。,True,True,175.2,True,True,952.4,True,True,119.8
+20,4,请综合全书观点，撰写一份面向医院管理层的 AI 医疗投资建议书，包含：当前可落地的项目、预期 ROI、风险评估和分阶段实施路径。,True,True,196.0,True,True,1488.4,True,True,123.2
